@@ -27,10 +27,10 @@
 .fabian .status, .fabian .fineprint, .fabian details { grid-column: 2; }
 .fabian .fineprint { margin-bottom: 0; }
 .fabian .offer .button { grid-area: 1 / 3 / span 2 / 4; }
-.fabian .offer details { margin-top: 0; }
+.fabian .offer .disclosure { grid-column: 2 / -1; margin-top: .85rem; }
 .fabian .profile { display: grid; grid-template-columns: 1.5fr 1fr; }
 .fabian .profile-copy { grid-column: 1/-1; display: grid; gap: 0 2rem; grid-template-columns: 1fr 1.56fr; }
-.fabian .profile-copy .section-title { grid-row: span 2; }
+.fabian .profile-copy .section-title { grid-row: span 3; }
 .fabian .profile-copy > p { margin: .25rem 0 .7rem; }
 .fabian .contact { background: #382937; color: #fff8ec; }
 .fabian .contact address strong { color: #f4cb82; }
@@ -39,12 +39,11 @@
 @media (max-width: 860px) {
   .fabian .offer-copy { grid-template-columns: 1fr 1.5fr; }
   .fabian .offer .button { grid-area: auto / 2; justify-self: start; margin-top: .5rem; }
-  .fabian .offer details { margin-top: .65rem; }
 }
 @media (max-width: 640px) {
   .fabian .hero, .fabian .offer-copy, .fabian .profile-copy { grid-template-columns: 1fr; }
   .fabian .hero-photo { aspect-ratio: 1.45; }
-  .fabian .offer h3, .fabian .status, .fabian .fineprint, .fabian .offer .button, .fabian details { grid-area: auto; }
+  .fabian .offer h3, .fabian .status, .fabian .fineprint, .fabian .offer .button, .fabian .offer .disclosure, .fabian .profile-copy .section-title { grid-area: auto; }
   .fabian .offer-lead, .fabian .profile-copy > p:first-of-type { margin-top: .9rem; }
   .fabian .desktop-break { display: none; }
 }
