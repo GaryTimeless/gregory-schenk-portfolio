@@ -31,6 +31,7 @@ def build(output, now=None):
     for name in STATIC: shutil.copy2(ROOT/name, stage/name)
     shutil.copytree(ROOT/'assets', stage/'assets')
     shutil.copytree(ROOT/'expertsearch', stage/'expertsearch')
+    shutil.copytree(ROOT/'waldwichtel', stage/'waldwichtel')
     customer = stage/'kundenprojekt'
     customer.mkdir()
     active = starts <= now < expires
@@ -48,7 +49,7 @@ def build(output, now=None):
             shutil.copy2(file, target)
     else:
         (customer/'index.html').write_text('''<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Vorschau beendet · Gregory Schenk</title><style>body{margin:0;background:#f9e8df;color:#183f45;font:17px/1.7 system-ui,sans-serif}main{max-width:640px;margin:12vh auto;padding:28px}h1{font:normal 42px/1.15 Georgia,serif}a{color:inherit}</style><main><p>Gregory Schenk · Webdesign aus Karlsruhe</p><h1>Die Vorschau ist derzeit nicht verfügbar.</h1><p>Der vorgesehene Besprechungszeitraum ist beendet oder hat noch nicht begonnen. Für eine Freischaltung melden Sie sich gern bei mir.</p><p><a href="mailto:gregoryschenk@me.com">Kontakt per E-Mail</a></p><p><a href="/">Zum Portfolio</a> · <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></p></main></html>''')
-    (stage/'robots.txt').write_text('User-agent: *\nDisallow: /kundenprojekt/assets/\nDisallow: /kundenprojekt/previews/\n')
+    (stage/'robots.txt').write_text('User-agent: *\nDisallow: /kundenprojekt/assets/\nDisallow: /kundenprojekt/previews/\nDisallow: /waldwichtel/assets/\n')
     if output.exists(): shutil.rmtree(output)
     stage.rename(output)
     print(json.dumps({'preview_active':active,'expires_at':manifest['expires_at']}))
