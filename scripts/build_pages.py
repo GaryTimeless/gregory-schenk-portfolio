@@ -32,6 +32,7 @@ def build(output, now=None):
     shutil.copytree(ROOT/'assets', stage/'assets')
     shutil.copytree(ROOT/'expertsearch', stage/'expertsearch')
     shutil.copytree(ROOT/'waldwichtel', stage/'waldwichtel')
+    shutil.copytree(ROOT/'hallo', stage/'hallo')
     customer = stage/'kundenprojekt'
     customer.mkdir()
     active = starts <= now < expires

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Hi, ich bin Greg. · Webdesign aus Karlsruhe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 1v38M1 20h38M6.5 6.5l27 27m0-27-27 27" stroke="currentColor" stroke-width="7"/></svg>Gregory Schenk</div>
+  <a href="gregory-schenk.vcf" type="text/vcard"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Kontakt speichern</a>
+</header>
+<main>
+  <section>
+    <h1>Hi, ich bin<br><em>Greg.</em><svg class="rays" viewBox="0 0 80 80" aria-hidden="true"><path d="M9 34Q14 15 22 5M29 46Q47 27 60 22M38 66Q57 61 74 63"/></svg></h1>
+    <p>Schön, dass du zu mir gefunden hast! Ich gestalte Websites und bin neugierig, was du vorhast.</p>
+    <p>Erzähl mir kurz, was du machst und für wen die Website gedacht ist. Den Rest klären wir im Gespräch.</p>
+    <a class="mail" href="mailto:gregoryschenk@me.com?subject=Meine%20Website">Schreib mir eine E-Mail <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <div class="address"><span id="email">gregoryschenk@me.com</span>
+      <button hidden aria-label="E-Mail-Adresse kopieren" title="Adresse kopieren"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5q0-2-3-2H6Q3 3 3 6v6q0 3 2 3"/></svg></button>
+      <small role="status"></small>
+    </div>
+  </section>
+  <figure>
+    <img src="../assets/gregory-schenk.jpg" alt="Greg sitzt lächelnd an seinem Schreibtisch.">
+    <figcaption>Liebe Grüße aus Karlsruhe! <svg viewBox="0 0 50 44" aria-hidden="true"><path d="M24 39C16 31 -4 15 5 6Q14 -2 23 17C31 -5 54 1 43 20Q38 29 24 39Z"/></svg></figcaption>
+  </figure>
+</main>
+<footer><span>© Gregory Schenk · Webdesign in Karlsruhe</span><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a></footer>
+<script>
+const copy = document.querySelector('button');
+const statusText = document.querySelector('small');
+const email = document.querySelector('#email');
+if (navigator.clipboard) copy.hidden = false;
+let timer;
+copy.onclick = async () => {
+  clearTimeout(timer);
+  try {
+    await navigator.clipboard.writeText(email.textContent);
+    statusText.textContent = 'Kopiert!';
+  } catch {
+    window.getSelection().selectAllChildren(email);
+    statusText.textContent = 'Bitte manuell kopieren';
+  }
+  timer = setTimeout(() => statusText.textContent = '', 3200);
+};
+</script>
+</body>
+</html>
