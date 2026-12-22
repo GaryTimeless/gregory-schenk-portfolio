@@ -2,90 +2,10 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex,nofollow,noarchive">
-<title>Hi, ich bin Greg. · Webdesign aus Karlsruhe</title>
-<link rel="stylesheet" href="style.css?v=4">
+<title>Gregory Schenk · Webdesign aus Karlsruhe</title>
+<link rel="canonical" href="https://g-schenk.de/">
+<script>location.replace('../' + location.search + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0;url=../"></noscript>
 </head>
-<body>
-<header>
-  <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 1v38M1 20h38M6.5 6.5l27 27m0-27-27 27" stroke="currentColor" stroke-width="7"/></svg>Gregory Schenk</div>
-  <a href="gregory-schenk.vcf" type="text/vcard"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Kontakt speichern</a>
-</header>
-<main>
-  <div class="intro">
-  <section>
-    <h1>Hi, ich bin<br><em>Greg.</em><svg class="rays" viewBox="0 0 80 80" aria-hidden="true"><path d="M9 34Q14 15 22 5M29 46Q47 27 60 22M38 66Q57 61 74 63"/></svg></h1>
-    <p>Du denkst über eine eigene Website nach? Dann meld dich bei mir.</p>
-    <p>Gerne nehme ich mir Zeit, dich kennenzulernen, zu verstehen, was dich besonders macht, und natürlich auch, welche Menschen du erreichen möchtest.</p>
-    <p>Daraus entwickle ich mit einem Blick für das Ganze und der Unterstützung von KI deine ganz persönliche Website.</p>
-    <p>Weitere Informationen zu mir findest du <a href="#ueber-mich" style="display:inline;font:inherit;text-decoration:underline;text-underline-offset:4px">weiter unten</a>.</p>
-    <a class="mail" href="mailto:Info@g-schenk.de?subject=Meine%20Website">Erzähl mir von deiner Idee <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-    <div class="address"><span id="email">Info@g-schenk.de</span>
-      <button hidden aria-label="E-Mail-Adresse kopieren" title="Adresse kopieren"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5q0-2-3-2H6Q3 3 3 6v6q0 3 2 3"/></svg></button>
-      <small role="status"></small>
-    </div>
-  </section>
-  <figure>
-    <img src="../assets/gregory-schenk.jpg" alt="Greg sitzt lächelnd an seinem Schreibtisch.">
-    <figcaption>Liebe Grüße aus Karlsruhe! <svg viewBox="0 0 50 44" aria-hidden="true"><path d="M24 39C16 31 -4 15 5 6Q14 -2 23 17C31 -5 54 1 43 20Q38 29 24 39Z"/></svg></figcaption>
-  </figure>
-  </div>
-  <section class="story" id="ueber-mich">
-    <h2>Auf <em>Umwegen</em> entdeckt man oft mehr als nur das Ziel.</h2>
-    <div>
-      <p>Meine berufliche Reise begann mit der Arbeit mit Kindern und Jugendlichen. Einige Jahre später habe ich mich entschieden, Wirtschaftsinformatik zu studieren. Heute unterstütze ich Unternehmen dabei, ihre IT-Sicherheit zu stärken.</p>
-      <p>Was geblieben ist? Ich möchte verstehen, was Menschen brauchen, und Technik so einsetzen, dass sie dabei hilft.</p>
-      <p>In meiner Freizeit mache ich gern Ausflüge mit meinem Hund, spiele mit meiner Familie und Freunden Brettspiele und programmiere Webseiten.</p>
-    </div>
-  </section>
-  <section class="story steps" id="erste-schritte">
-    <h2>Die ersten <em>Schritte</em></h2>
-    <div>
-      <p>In einem ersten Gespräch klären wir, was du dir für deine Webseite wünschst und welchen Umfang sie haben soll.</p>
-      <p>Anschließend bekommst du einen ersten kostenlosen Entwurf. So merken wir beide, ob die Richtung stimmt und wir gut zusammenarbeiten.</p>
-      <p>Beim Einsatz von KI achte ich auf den Schutz deiner personenbezogenen Daten.</p>
-    </div>
-  </section>
-  <details>
-    <summary>Ein Blick in mein Portfolio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary>
-    <div class="projects">
-      <a href="https://my-darmbalance.de/" rel="noreferrer">
-        <img loading="lazy" src="../assets/darmbalance.jpg" alt="">
-        <strong>DARMbalance ↗</strong>
-        <span>Christine stellt sich und ihre Begleitung rund um die Darmgesundheit vor.</span>
-      </a>
-      <a href="https://impulspace.com/" rel="noreferrer">
-        <img loading="lazy" src="../assets/impulspace.jpg" alt="">
-        <strong>IMPULSPACE ↗</strong>
-        <span>Andrea Hornung präsentiert ihre Vorträge und Seminare zur digitalen Sicherheit.</span>
-      </a>
-      <a href="https://zahn360.com/" rel="noreferrer">
-        <img loading="lazy" src="../assets/zahn360.jpg" alt="">
-        <strong>ZAHN 360 ↗</strong>
-        <span>Ein Blick ins Weinheimer Zahnlabor für Patienten, Praxen und künftige Teammitglieder.</span>
-      </a>
-    </div>
-  </details>
-</main>
-<footer><span>© Gregory Schenk · Webdesign in Karlsruhe</span><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a></footer>
-<script>
-const copy = document.querySelector('button');
-const statusText = document.querySelector('small');
-const email = document.querySelector('#email');
-if (navigator.clipboard) copy.hidden = false;
-let timer;
-copy.onclick = async () => {
-  clearTimeout(timer);
-  try {
-    await navigator.clipboard.writeText(email.textContent);
-    statusText.textContent = 'Kopiert!';
-  } catch {
-    window.getSelection().selectAllChildren(email);
-    statusText.textContent = 'Bitte manuell kopieren';
-  }
-  timer = setTimeout(() => statusText.textContent = '', 3200);
-};
-</script>
-</body>
+<body><a href="../">Zur Startseite von Gregory Schenk</a></body>
 </html>

@@ -4,7 +4,7 @@ Offizielle persönliche Portfolio-Website von Gregory Schenk.
 
 **Website:** https://g-schenk.de/
 
-Statisches HTML, CSS und JavaScript. Die Hauptseite nutzt direkte E-Mail-Links an Info@g-schenk.de. Impressum und Datenschutz sind als eigene Seiten erreichbar. Keine Analysewerkzeuge oder eingebetteten externen Schriften. Alle Referenzen öffnen Projektdetails im Popup; vorhandene Website-Links stehen im jeweiligen Popup. Ludonect ist als pausiertes Projekt gekennzeichnet.
+Statisches HTML, CSS und JavaScript. Die Hauptseite nutzt direkte E-Mail-Links an Info@g-schenk.de. Impressum und Datenschutz sind als eigene Seiten erreichbar. Keine Analysewerkzeuge oder eingebetteten externen Schriften. Das aufklappbare Portfolio enthält drei direkte Projektlinks. Die Startseite liegt in `index.html`. Der bisherige Link `/hallo/` leitet dorthin weiter. CSS, Caveat und Kontaktkarte liegen weiter in `hallo/`. Die vorherige Startseite ist im Commit `5c8433d` erhalten.
 
 GitHub Pages veröffentlicht über `.github/workflows/pages.yml` das erzeugte Verzeichnis `_site`. Die Datei `CNAME` enthält die eigene Domain und muss erhalten bleiben. Frühere Gestaltungsrichtungen sind ausschließlich im Git-Branch `archiv/portfolio-entwuerfe` aufbewahrt und werden nicht über GitHub Pages veröffentlicht.
 
