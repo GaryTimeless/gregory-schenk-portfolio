@@ -77,3 +77,5 @@ summary{padding:20px 0}
   clip-path:inset(0 -100vmax);
 }
 .steps,.steps + details{border-top:0}
+
+@media(max-width:360px){.mail{padding-inline:18px;gap:12px}}
