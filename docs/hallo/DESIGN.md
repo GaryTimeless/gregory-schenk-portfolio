@@ -14,6 +14,6 @@ Nur der leicht gedrehte Fotoabzug wirft einen weichen Schatten.
 ## Interaktion
 L1. Kurzer Auftritt des Abzugs, sanftes Anheben, Kopierbestätigung. Reduzierte Bewegung respektieren.
 ## Leitlinien
-Direkte Ansprache, echte Adresse, kurzer Einstieg, sichtbarer Fokus. Keine Projektgalerie, kein Formularzwang, keine externen Einbettungen, keine fingierten Kundenstimmen.
+Direkte Ansprache, echte Adresse, kurzer Einstieg, sichtbarer Fokus. Drei Projektbeispiele erst nach Öffnen der Portfoliozeile, kein Formularzwang, keine externen Einbettungen, keine fingierten Kundenstimmen.
 ## Mobil
 Ab 760 px zweispaltig. Darunter kompakter Abzug nach dem Kontakt, mindestens 44 px für Aktionen.
