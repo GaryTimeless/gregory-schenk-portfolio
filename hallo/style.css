@@ -70,3 +70,10 @@ h2{margin-bottom:24px;font-size:clamp(38px,10.5vw,52px)}
 summary{padding:20px 0}
 .projects{grid-template-columns:1fr;gap:32px;padding:8px 0 36px}
 }
+.steps{
+  --beige:#efe5d3;
+  background:var(--beige);
+  box-shadow:0 0 0 100vmax var(--beige);
+  clip-path:inset(0 -100vmax);
+}
+.steps,.steps + details{border-top:0}
